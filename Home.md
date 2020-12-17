@@ -1,6 +1,6 @@
 # Welcome to the spherical-bessel-final20 wiki!
 
-The physics background information, including the derivation of the problem, as well as research on various computational techniques can be found in the "Physic Background" pdf file. This pdf was rendered using Latex as opposed to markdown due to the amount of Latex used within the document. Since github markdown does not have Latex support, this file stands in place of the github wiki. The pdf should be complete with hyperlinks so as to make your reading as easy as possible.
+The physics background information, including the derivation of the problem, as well as research on various computational techniques can be found in the "Report/Wiki" pdf file. This pdf was rendered using Latex as opposed to markdown due to the amount of Latex used within the document. Since github markdown does not have Latex support, this file stands in place of the github wiki. The pdf should be complete with hyperlinks so as to make your reading as easy as possible.
 ### Informaiton on Compiling
 Personally I choose to use [Overleaf](www.overleaf.com) as a free web client to compile my latex documents. Uploading the latex source files found in the "Latex Source" folder to overleaf should immediately produce a copy of the compiled pdf without any needs to adjust settings. In the event that the user would prefer a local latex compiler, there are many solutions avaiable. The document should not include any _exotic_ packages that would not be present in the standard distributions of Latex. 
 
